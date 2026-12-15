@@ -25,7 +25,7 @@
 # ~1.1 GiB), pinned to an exact release and its multi-arch index
 # digest, and add MongoDB + Redis + Python.
 
-FROM docker.io/sharelatex/sharelatex:6.3.2@sha256:ada39211c54a1e748065834ec44d3a49094cc475c28d8b803a251901592a94b2
+FROM docker.io/sharelatex/sharelatex:6.3.4@sha256:8fe42ff1991cb0cd5a3750171d2c568f78cd8c75f60eba1279e5ddf6fd427271
 
 USER root
 
